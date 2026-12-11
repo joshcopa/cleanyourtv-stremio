@@ -1,0 +1,11 @@
+{
+ "id":"stremio-es","name":"Stremio - Seguir viendo","version":"1.0.0",
+ "description":"Tus últimas series y películas en curso. Vincula Stremio desde la tarjeta.",
+ "kind":"service","entry":{"service":"service.js"},"permissions":["net.fetch","luna"],
+ "luna":[{"uri":"luna://com.webos.applicationManager/launch"}],
+ "provides":["cards"],"minService":"1.6.17",
+ "cards":[{"id":"seguir","name":"Stremio - Seguir viendo","version":"1.0.0","size":"large","page":"card.html","poll":15,
+ "description":"Tres o cuatro títulos en curso. OK abre Stremio.",
+ "actions":[{"name":"link","label":"Vincular Stremio"},{"name":"open","label":"Abrir Stremio"},{"name":"logout","label":"Desvincular"},{"name":"confirm","label":"Confirmar desconexión"}],
+ "options":[{"key":"count","kind":"choice","label":"Títulos","default":"4","choices":[["4","Cuatro"],["3","Tres"]]}]}]
+}

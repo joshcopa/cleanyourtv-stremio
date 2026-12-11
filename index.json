@@ -5,16 +5,40 @@
       "name": "Stremio Continue Watching (demo)",
       "version": "0.1.1",
       "description": "Offline layout test with fictional data.",
-      "about": "No network, no credentials, no playback actions.",
+      "about": "",
       "preview": "",
       "kind": "service",
       "permissions": [],
+      "luna": [],
       "files": {
         "addon.json": "b4ab208a529508f06105100c6ee97c44d8847404a52c678b41f1a4575f1f5ebc",
-        "service.js": "1f44598ec968e98f763fd3ba11fe389147d1dca9b2e2c4a5bd72c37db808b73d",
-        "cards/continue/card.html": "8e9614358c1acdfea1e9c7f6ec82f2864eddec7c7ee66d20a538fcfffb203281",
         "cards/continue/card.css": "b5309b64873389409c06d5eed75e5cf11508418fe5a8a9c0f235803dc2c99f48",
-        "cards/continue/card.js": "1f68f35de996109c460121d721390879941fb9c3e335a49bfe386664d612997c"
+        "cards/continue/card.html": "8e9614358c1acdfea1e9c7f6ec82f2864eddec7c7ee66d20a538fcfffb203281",
+        "cards/continue/card.js": "1f68f35de996109c460121d721390879941fb9c3e335a49bfe386664d612997c",
+        "service.js": "1f44598ec968e98f763fd3ba11fe389147d1dca9b2e2c4a5bd72c37db808b73d"
+      }
+    },
+    {
+      "id": "stremio-es",
+      "name": "Stremio - Seguir viendo",
+      "version": "1.0.0",
+      "description": "Tus últimas series y películas en curso. Vincula Stremio desde la tarjeta.",
+      "about": "",
+      "preview": "",
+      "kind": "service",
+      "permissions": [
+        "net.fetch",
+        "luna"
+      ],
+      "luna": [
+        "luna://com.webos.applicationManager/launch"
+      ],
+      "files": {
+        "addon.json": "f839097193e457d49820cae92cffaf0923dd63cb77caab01b65a58d7b946a792",
+        "cards/seguir/card.css": "a8a7e78285a72beeeca9cc724e2b335e738cf7e077c302f2d797a5c072185b77",
+        "cards/seguir/card.html": "0a0256500932331a0e57ff4c877fb93602e527da974d7ab1ef22a78463294847",
+        "cards/seguir/card.js": "e2e7110c2e2a335d650a52373b699480ae2b95019b611680146abff2630c6589",
+        "service.js": "8cf46ccdde40b2c1d3d182ea66f6af9af14f5ff9438aa6b784ac5f9b8da096e6"
       }
     }
   ]

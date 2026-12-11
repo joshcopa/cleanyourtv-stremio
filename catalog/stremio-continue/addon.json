@@ -1,14 +1,13 @@
 {
   "id": "stremio-continue",
   "name": "Stremio Continue Watching (demo)",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Offline layout test with fictional data.",
   "kind": "service",
   "entry": {
     "service": "service.js"
   },
   "permissions": [],
-  "luna": [],
   "provides": [
     "cards"
   ],
@@ -17,7 +16,7 @@
     {
       "id": "continue",
       "name": "Stremio - Seguir viendo (prueba)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Datos ficticios, sin conexión a Stremio.",
       "size": "large",
       "page": "card.html",

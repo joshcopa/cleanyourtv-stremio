@@ -1,0 +1,22 @@
+{
+  "addons": [
+    {
+      "id": "stremio-continue",
+      "name": "Stremio Continue Watching (demo)",
+      "version": "0.1.0",
+      "description": "Offline layout test with fictional data.",
+      "about": "No network, no credentials, no playback actions.",
+      "preview": "",
+      "kind": "service",
+      "permissions": [],
+      "luna": [],
+      "files": {
+        "addon.json": "3e5f9c3ed5d43332921715e6afdbf2d55fec8a29dda6d5b7429116d4e7ec7636",
+        "service.js": "1f44598ec968e98f763fd3ba11fe389147d1dca9b2e2c4a5bd72c37db808b73d",
+        "cards/continue/card.html": "8e9614358c1acdfea1e9c7f6ec82f2864eddec7c7ee66d20a538fcfffb203281",
+        "cards/continue/card.css": "b5309b64873389409c06d5eed75e5cf11508418fe5a8a9c0f235803dc2c99f48",
+        "cards/continue/card.js": "1f68f35de996109c460121d721390879941fb9c3e335a49bfe386664d612997c"
+      }
+    }
+  ]
+}
